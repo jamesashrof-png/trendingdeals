@@ -1,0 +1,55 @@
+# Trending Deals Online
+> Independent, research-based technology buying guides covering compatibility, product limitations and realistic purchase decisions. As an Amazon Associate, Trending Deals Online earns from qualifying purchases.
+
+This is an optional human- and machine-readable content index, **not a crawler permission file or a guarantee of AI search visibility**. Use the linked HTML article for the full editorial assessment, sources, current caveats and affiliate disclosures. Manufacturer specifications, prices, product availability and software compatibility can change.
+
+## Focused Buying Problems: Desktop, Networking & Transcription
+- [USB Switch for Two Computers: Share Your Keyboard, Mouse and Webcam](https://trendingdeals.online/best-usb-switch-two-computers.html): Choosing a way to share USB peripherals between two computers without confusing USB switching with display switching.
+- [Mini UPS for Router and Fiber ONT: What Must Match Before You Buy](https://trendingdeals.online/mini-ups-router-fiber-ont.html): Checking electrical and network compatibility before buying a backup battery for a router and optical network terminal (ONT).
+- [Express Scribe Foot Pedals: Free vs Pro, Mac & Windows Compatibility](https://trendingdeals.online/express-scribe-foot-pedal-compatibility.html): Selecting a transcription pedal by exact hardware model, Express Scribe edition, software version and operating system.
+
+## Wearables and Health-Technology Comparisons
+- [Oura Ring 4 Sleep & Recovery Review (2026): Who Should Buy It?](https://trendingdeals.online/oura-ring-4-executive-sleep-tracker.html): Whether the older Oura Ring 4 remains worthwhile after Ring 5, including membership and ownership tradeoffs.
+- [Oura Ring 4 vs. Apple Watch Series 12: Which Should You Buy in 2026?](https://trendingdeals.online/oura-ring4-vs.-apple-watch-review.html): Choosing between a dedicated Oura Ring 4 and a current full-function Apple Watch Series 12.
+- [Oura Ring 4 for PCOS & Irregular Cycles: What It Can and Cannot Track](https://trendingdeals.online/oura-ring-4-review-pcos-cycle-tracking.html): Explaining wearable temperature trends and the difference between Oura Cycle Insights, Oura Fertile Window and Natural Cycles.
+
+## Audio, Home and Everyday Technology
+- [Sony WH-1000XM5 Review (2026): Still Worth Buying?](https://trendingdeals.online/sony-headphones-review.html): Deciding whether WH-1000XM5 remains good value versus newer WH-1000XM6 and alternative fit styles.
+- [Breville Barista Touch (BES880) Review: Is Its Convenience Worth It?](https://trendingdeals.online/breville-review.html): Assessing a touchscreen-guided espresso machine with some automation but ongoing manual work.
+- [Citizen Eco-Drive Garrison Review: Which Model Is Right for You?](https://trendingdeals.online/citizen-watch-review.html): Identifying the actual Garrison reference and understanding light-powered care requirements before purchase.
+- [Roborock S8 Pro Ultra Review: Is It Still Worth Buying in 2026?](https://trendingdeals.online/roborock-review.html): Judging the value of an older premium robot vacuum compared with newer models, taking maintenance and floor limitations into account.
+- [i-box Dawn Review (2026): Wireless Charging, Dual Alarms and Real-World Tradeoffs](https://trendingdeals.online/ibox-dawn-review.html): Checking whether an all-in-one alarm clock radio meets a phone’s charging and bedside needs.
+- [Shokz OpenRun Pro 2 Review: DualPitch Sound, Fit & Battery Life](https://trendingdeals.online/shokz-headphones-review.html): Understanding the hybrid audio design and fit, battery and protection tradeoffs versus closed headphones.
+
+## Creation, Presentation & Display Workflows
+- [DJI Osmo Mobile 7P Review: Tracking, Battery Life & Phone Compatibility](https://trendingdeals.online/dji-osmo-review.html): Evaluating phone fit, tracking modes and realistic operating time for solo video makers.
+- [4K60 Video Wall Controller Guide: What Four Screens Actually Display](https://trendingdeals.online/video-wall-controller-review.html): Understanding model-specific input, output and orientation limits before buying a video-wall processor.
+- [IPEVO V4K PRO 120 Review: Specs, Compatibility & Buying Advice](https://trendingdeals.online/ipevo-camera-review.html): Selecting a computer-connected document camera for live paper demonstrations and video meetings.
+
+## Publication and Editorial Information
+- [Homepage](https://trendingdeals.online/): Curated product discovery and featured buyer guides.
+- [All 16 guides](https://trendingdeals.online/blog.html): Browse and filter the full editorial library.
+- [How we review](https://trendingdeals.online/editorial-standards.html): Research-led methodology, evidence limits and disclosure policy.
+- [Contact](https://trendingdeals.online/contact.html): Corrections and editorial enquiries.
+- [Privacy Policy](https://trendingdeals.online/privacy.html): Website data-handling and consent information.
+- [Terms of Service](https://trendingdeals.online/terms.html): Website terms and disclosures.
+
+## Optional
+- [Expanded 16-guide archive](https://trendingdeals.online/llms-full.txt): Practical decision profiles, tradeoffs and short FAQs for each published guide.
+- [XML Sitemap](https://trendingdeals.online/sitemap.xml): Website URL discovery.
+
+## Content and Safety Notes
+- Editorial claims represent research and interpretation, not hands-on product testing unless a linked article documents testing methods.
+- Comparisons are use-case specific. Do not imply all products are comparable substitutes.
+- Wearable health metrics are informational; no diagnosis, treatment or contraception recommendation is provided.
+- Natural Cycles and Oura Fertile Window are separate products; follow official device and app documentation for current scope and regulatory conditions.
+- Check exact hardware model, region, current price, seller and compatibility directly with the manufacturer or merchant before purchase.
+- Amazon links in published articles may be affiliate links; the publisher does not report verified retail inventory or sales.
+
+Archive index updated: 2026-11-08. Published article dates and source verification dates may differ.
+
+
+<!-- TD-PUBLISHER:START -->
+## Additional published troubleshooting and buying guides
+- [Express Scribe Foot Pedal Not Working? Detection, Setup & License Fixes](https://trendingdeals.online/express-scribe-foot-pedal-troubleshooting.html): Troubleshoot USB detection, controller setup, pedal mapping and Free-versus-Pro restrictions before replacing hardware.
+<!-- TD-PUBLISHER:END -->
