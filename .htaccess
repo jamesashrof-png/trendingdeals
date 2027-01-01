@@ -1,6 +1,0 @@
-
-RewriteEngine on
-RewriteCond %{HTTP_HOST} ^trendingdeals\.online$ [OR]
-RewriteCond %{HTTP_HOST} ^www\.trendingdeals\.online$
-RewriteRule ^oura\-review\.html$ "https\:\/\/trendingdeals\.online\/oura\-ring4\-vs\.\-apple\-watch\-review\.html" [R=301,L]
-
