@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | Trending Deals Online</title>
+    <script src="https://cdn.tailwindcss.com?plugins=typography"></script>
+    <style>body { font-family: sans-serif; background-color: #FAFAFA; color: #111; }</style>
+</head>
+<body class="antialiased flex flex-col min-h-screen">
+    <!-- Header with Mobile Menu & Blog Link -->
+    <header class="border-b border-gray-200 bg-white sticky top-0 z-50 shadow-sm relative">
+        <div class="max-w-4xl mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="https://trendingdeals.online/" class="flex items-center space-x-3">
+                <img src="assets/images/logo.png" alt="Trending Deals Online" class="h-12 w-auto">
+                <span class="text-xl md:text-2xl font-bold tracking-widest uppercase text-black editorial-font hidden sm:block">
+                    Trending Deals
+                </span>
+            </a>
+            <!-- Desktop Nav -->
+            <nav class="hidden md:flex space-x-6 text-xs uppercase tracking-widest text-gray-500 font-medium">
+                <a href="index.html" class="hover:text-black transition">Top Picks</a>
+                <a href="blog.html" class="hover:text-black transition text-teal-600 font-bold">Blog</a>
+                <a href="contact.html" class="hover:text-black transition">Contact</a>
+            </nav>
+            <!-- Mobile Menu Toggle Button -->
+            <button id="mobile-menu-button" class="md:hidden flex items-center justify-center p-2 text-gray-500 hover:text-black focus:outline-none">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                </svg>
+            </button>
+        </div>
+        <!-- Mobile Dropdown Container -->
+        <div id="mobile-menu" class="hidden absolute w-full bg-white border-b border-gray-200 shadow-md md:hidden">
+            <div class="px-6 pt-2 pb-4 space-y-2 flex flex-col text-xs uppercase tracking-widest text-gray-500 font-medium">
+                <a href="index.html" class="block py-3 hover:text-black transition border-b border-gray-50">Top Picks</a>
+                <a href="blog.html" class="block py-3 hover:text-black transition border-b border-gray-50 text-teal-600 font-bold">Blog</a>
+                <a href="contact.html" class="block py-3 hover:text-black transition">Contact</a>
+            </div>
+        </div>
+    </header>
+
+    <main class="max-w-3xl mx-auto px-6 py-16 flex-grow prose prose-slate">
+        <h1>Contact Us</h1>
+        <p><strong>Email:</strong> contact@trendingdeals.online</p>
+    </main>
+
+    <footer class="bg-black text-white py-8 text-center text-xs uppercase tracking-widest">
+        <a href="index.html" class="text-gray-400 hover:text-white">Return Home</a>
+        <div class="max-w-4xl mx-auto px-6 mt-8 pt-8 border-t border-gray-800 text-[10px] text-gray-500 text-center leading-relaxed">
+            <p>This site is not a part of the Facebook website or Facebook Inc. Additionally, This site is NOT endorsed by Facebook in any way. FACEBOOK is a trademark of FACEBOOK, Inc. This site is also not affiliated with, endorsed by, or sponsored by TikTok or ByteDance Ltd.</p>
+        </div>
+    </footer>
+    <script>
+        const btn = document.getElementById('mobile-menu-button');
+        const menu = document.getElementById('mobile-menu');
+        btn.addEventListener('click', () => { menu.classList.toggle('hidden'); });
+    </script>
+    
+<div id="cookie-banner" class="fixed bottom-0 left-0 right-0 bg-white border-t border-gray-200 p-4 shadow-[0_-4px_6px_-1px_rgba(0,0,0,0.1)] z-[100] hidden">
+        <div class="max-w-4xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4">
+            <div class="text-sm text-gray-600 text-center sm:text-left">
+                We use cookies and third-party tracking (like Google Analytics) to analyze traffic and optimize your experience. By clicking "Accept", you agree to our use of cookies as outlined in our <a href="privacy.html" class="text-teal-600 underline">Privacy Policy</a>.
+            </div>
+            <div class="flex gap-3 shrink-0">
+                <button id="decline-cookies" class="px-4 py-2 text-sm font-medium text-gray-600 hover:text-black border border-gray-300 rounded transition">Decline</button>
+                <button id="accept-cookies" class="px-4 py-2 text-sm font-medium text-white bg-black hover:bg-teal-600 rounded transition">Accept</button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Cookie Consent Logic
+        document.addEventListener("DOMContentLoaded", function() {
+            const banner = document.getElementById('cookie-banner');
+            const acceptBtn = document.getElementById('accept-cookies');
+            const declineBtn = document.getElementById('decline-cookies');
+
+            if (!localStorage.getItem('cookieConsent')) {
+                banner.classList.remove('hidden');
+            }
+
+            acceptBtn.addEventListener('click', () => {
+                localStorage.setItem('cookieConsent', 'accepted');
+                banner.classList.add('hidden');
+                // Pushes the consent signal to Google Tag Manager
+                window.dataLayer = window.dataLayer || [];
+                window.dataLayer.push({'event': 'cookie_consent_accepted'});
+            });
+
+            declineBtn.addEventListener('click', () => {
+                localStorage.setItem('cookieConsent', 'declined');
+                banner.classList.add('hidden');
+            });
+        });
+    </script>    
+</body>
+</html>

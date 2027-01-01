@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy | Trending Deals Online</title>
+    <script src="https://cdn.tailwindcss.com?plugins=typography"></script>
+    <style>body { font-family: sans-serif; background-color: #FAFAFA; color: #111; }</style>
+</head>
+<body class="antialiased flex flex-col min-h-screen">
+    <header class="border-b border-gray-200 bg-white sticky top-0 z-50 shadow-sm relative">
+        <div class="max-w-4xl mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="https://trendingdeals.online/" class="flex items-center space-x-3">
+                <img src="assets/images/logo.png" alt="Trending Deals Online" class="h-12 w-auto">
+                <span class="text-xl md:text-2xl font-bold tracking-widest uppercase text-black editorial-font hidden sm:block">
+                    Trending Deals
+                </span>
+            </a>
+            <nav class="hidden md:flex space-x-6 text-xs uppercase tracking-widest text-gray-500 font-medium">
+                <a href="index.html" class="hover:text-black transition">Top Picks</a>
+                <a href="blog.html" class="hover:text-black transition text-teal-600 font-bold">Blog</a>
+                <a href="contact.html" class="hover:text-black transition">Contact</a>
+            </nav>
+            <button id="mobile-menu-button" class="md:hidden flex items-center justify-center p-2 text-gray-500 hover:text-black focus:outline-none">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                </svg>
+            </button>
+        </div>
+        <div id="mobile-menu" class="hidden absolute w-full bg-white border-b border-gray-200 shadow-md md:hidden">
+            <div class="px-6 pt-2 pb-4 space-y-2 flex flex-col text-xs uppercase tracking-widest text-gray-500 font-medium">
+                <a href="index.html" class="block py-3 hover:text-black transition border-b border-gray-50">Top Picks</a>
+                <a href="blog.html" class="block py-3 hover:text-black transition border-b border-gray-50 text-teal-600 font-bold">Blog</a>
+                <a href="contact.html" class="block py-3 hover:text-black transition">Contact</a>
+            </div>
+        </div>
+    </header>
+
+    <main class="max-w-3xl mx-auto px-6 py-16 flex-grow prose prose-slate">
+        <h1>Privacy Policy</h1>
+        <p>Last updated: May 12, 2026</p>
+        
+        <h2>Amazon Associates Program Disclaimer</h2>
+        <p>Trending Deals Online is a participant in the Amazon Services LLC Associates Program. As an Amazon Associate I earn from qualifying purchases.</p>
+        
+        <h2>Advertising, Analytics & Third-Party Tracking</h2>
+        <p>To measure the effectiveness of our advertising campaigns and understand site traffic, we utilize third-party tracking technologies, including Google Tag Manager, Google Analytics 4 (GA4), the Meta (Facebook) Pixel, and the TikTok Pixel.</p>
+        
+        <p><strong>Cookies and Data Collection:</strong> These tools use cookies, web beacons, and similar technologies to collect data about your interactions with our website. This data may include IP addresses, browser types, device identifiers, general location data, and browsing behavior. We use this information strictly to analyze website performance and serve targeted advertisements on third-party platforms (like YouTube, Google Search, Facebook, and TikTok).</p>
+        
+        <p><strong>Google Analytics & Advertising Features:</strong> We have enabled Google Analytics Advertising Features, which allows Google to collect data via Google advertising cookies and identifiers. We do not merge personally identifiable information with non-personally identifiable information collected through any Google advertising product.</p>
+        
+        <p><strong>Your Opt-Out Rights:</strong> You have full control over your data. You can adjust your ad preferences or opt out of personalized advertising by visiting:</p>
+        <ul>
+            <li><a href="https://myadcenter.google.com/" target="_blank" rel="noopener noreferrer">Google Ad Settings</a></li>
+            <li><a href="https://optout.networkadvertising.org/" target="_blank" rel="noopener noreferrer">The Network Advertising Initiative Opt-Out Page</a></li>
+            <li>Your native Facebook or TikTok account privacy settings.</li>
+            <li>You may also use the <a href="https://tools.google.com/dlpage/gaoptout" target="_blank" rel="noopener noreferrer">Google Analytics Opt-out Browser Add-on</a> to prevent your data from being used by GA4.</li>
+        </ul>
+
+        <h2>Information Collection & Use</h2>
+        <p>Aside from the advertising analytics mentioned above, we do not directly collect, store, or process personal identifiable information or payment details. All transactions occur securely on Amazon.com.</p>
+    </main>
+
+    <footer class="bg-black text-white py-8 text-center text-xs uppercase tracking-widest">
+        <a href="index.html" class="text-gray-400 hover:text-white">Return Home</a>
+        <div class="max-w-4xl mx-auto px-6 mt-8 pt-8 border-t border-gray-800 text-[10px] text-gray-500 text-center leading-relaxed">
+            <p>This site is not a part of the Facebook website or Facebook Inc. Additionally, This site is NOT endorsed by Facebook in any way. FACEBOOK is a trademark of FACEBOOK, Inc. This site is also not affiliated with, endorsed by, or sponsored by TikTok or ByteDance Ltd.</p>
+        </div>
+    </footer>
+
+    <div id="cookie-banner" class="fixed bottom-0 left-0 right-0 bg-white border-t border-gray-200 p-4 shadow-[0_-4px_6px_-1px_rgba(0,0,0,0.1)] z-[100] hidden">
+        <div class="max-w-4xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4">
+            <div class="text-sm text-gray-600 text-center sm:text-left">
+                We use cookies and third-party tracking (like Google Analytics) to analyze traffic and optimize your experience. By clicking "Accept", you agree to our use of cookies as outlined in our <a href="privacy.html" class="text-teal-600 underline">Privacy Policy</a>.
+            </div>
+            <div class="flex gap-3 shrink-0">
+                <button id="decline-cookies" class="px-4 py-2 text-sm font-medium text-gray-600 hover:text-black border border-gray-300 rounded transition">Decline</button>
+                <button id="accept-cookies" class="px-4 py-2 text-sm font-medium text-white bg-black hover:bg-teal-600 rounded transition">Accept</button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Mobile Menu Logic
+        const btn = document.getElementById('mobile-menu-button');
+        const menu = document.getElementById('mobile-menu');
+        btn.addEventListener('click', () => { menu.classList.toggle('hidden'); });
+
+        // Cookie Consent Logic
+        document.addEventListener("DOMContentLoaded", function() {
+            const banner = document.getElementById('cookie-banner');
+            const acceptBtn = document.getElementById('accept-cookies');
+            const declineBtn = document.getElementById('decline-cookies');
+
+            // Check if user has already made a choice
+            if (!localStorage.getItem('cookieConsent')) {
+                banner.classList.remove('hidden');
+            }
+
+            acceptBtn.addEventListener('click', () => {
+                localStorage.setItem('cookieConsent', 'accepted');
+                banner.classList.add('hidden');
+                // You can add a GTM dataLayer push here if you want to trigger tags based on consent
+            });
+
+            declineBtn.addEventListener('click', () => {
+                localStorage.setItem('cookieConsent', 'declined');
+                banner.classList.add('hidden');
+            });
+        });
+    </script>
+</body>
+</html>
